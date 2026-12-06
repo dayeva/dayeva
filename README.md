@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hola, soy Daniel Yepes Vargas
 
-<!--
-**dayeva/dayeva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador full stack enfocado en IA aplicada a negocios.** Sabaneta, Colombia.
 
-Here are some ideas to get you started:
+Cofundé una agencia de viajes y la dirigí durante más de 8 años, hasta su venta. Ahora construyo software para hotelería, turismo y comercio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto principal: PulseMS
+
+Plataforma SaaS en desarrollo que une hotel, punto de venta y tienda sobre una sola base.
+
+- Reservas en línea, calendario, check-in, cuenta del huésped y limpieza
+- Punto de venta con inventario, manillas de pago y ventas sin conexión
+- Pagos con Wompi y reportes de ocupación, ADR y RevPAR
+- Pruebas con Playwright y Vitest, pruebas de base de datos e integración continua
+
+`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS`
+
+[Ver la aplicación](https://pulse-ms-rn2x.vercel.app)
+
+## IA aplicada
+
+- **Asistente de WhatsApp para Makai Hostel:** responde con OpenAI, guarda el historial en MongoDB y pasa la conversación a un asesor cuando el cliente lo pide. `TypeScript` `BuilderBot` `Docker`
+- **Bot de WhatsApp para Monocuco Travels:** atención a viajeros con flujos guiados e IA. `JavaScript` `Docker`
+
+El código de estos proyectos es privado. Con gusto hago una demostración de PulseMS en una entrevista.
+
+## Cómo trabajo
+
+Uso agentes de IA como Claude Code en el desarrollo, con cambios pequeños, pull requests y pruebas automáticas.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/daniel-yepes-vargas/)
