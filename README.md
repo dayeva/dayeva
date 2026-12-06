@@ -17,6 +17,22 @@ Plataforma SaaS en desarrollo que une hotel, punto de venta y tienda sobre una s
 
 [Ver la aplicación](https://pulse-ms-rn2x.vercel.app)
 
+### Capturas
+
+*Datos ficticios de demostración.*
+
+**Calendario de reservas por habitación**
+
+![Calendario semanal de PulseMS con reservas, precios y ocupación por habitación](capturas/1-calendario.png)
+
+**Cuenta del huésped, con las noches y los consumos del bar**
+
+![Reserva en PulseMS con el alojamiento y los consumos del bar en una sola cuenta](capturas/2-cuenta-del-huesped.png)
+
+**Punto de venta que sigue funcionando sin internet**
+
+![Caja rápida de PulseMS con una venta del bar en curso](capturas/3-punto-de-venta.png)
+
 ## IA aplicada
 
 - **Asistente de WhatsApp para Makai Hostel:** responde con OpenAI, guarda el historial en MongoDB y pasa la conversación a un asesor cuando el cliente lo pide. `TypeScript` `BuilderBot` `Docker`
