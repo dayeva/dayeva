@@ -35,10 +35,23 @@ Plataforma SaaS en desarrollo que une hotel, punto de venta y tienda sobre una s
 
 ## IA aplicada
 
+### Recepcionista con IA para hoteles
+
+Chat de demostración, con un hotel ficticio, que consulta disponibilidad y precios y prepara reservas. La IA no puede confirmarlas: solo la persona, con un botón.
+
+- IA conectada a datos mediante herramientas, con límites de gasto
+- Pruebas automáticas y evaluación de las respuestas con la IA real, con los resultados publicados
+
+`Next.js` `TypeScript` `Claude API` `Zod` `Vitest`
+
+[Ver el código](https://github.com/dayeva/recepcionista-ia)
+
+### Bots de WhatsApp
+
 - **Asistente de WhatsApp para Makai Hostel:** responde con OpenAI, guarda el historial en MongoDB y pasa la conversación a un asesor cuando el cliente lo pide. `TypeScript` `BuilderBot` `Docker`
 - **Bot de WhatsApp para Monocuco Travels:** atención a viajeros con flujos guiados e IA. `JavaScript` `Docker`
 
-El código de estos proyectos es privado. Con gusto hago una demostración de PulseMS en una entrevista.
+El código de PulseMS y de los bots es privado. Con gusto hago una demostración de PulseMS en una entrevista.
 
 ## Cómo trabajo
 
