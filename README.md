@@ -51,7 +51,17 @@ Chat de demostración, con un hotel ficticio, que consulta disponibilidad y prec
 - **Asistente de WhatsApp para Makai Hostel:** responde con OpenAI, guarda el historial en MongoDB y pasa la conversación a un asesor cuando el cliente lo pide. `TypeScript` `BuilderBot` `Docker`
 - **Bot de WhatsApp para Monocuco Travels:** atención a viajeros con flujos guiados e IA. `JavaScript` `Docker`
 
-El código de PulseMS y de los bots es privado. Con gusto hago una demostración de PulseMS en una entrevista.
+El código de PulseMS, de los bots y del sitio de Makai es privado. Con gusto hago una demostración de PulseMS en una entrevista.
+
+## Sitio web de Makai Hostel
+
+Web de un hostal de playa en Necoclí, Antioquia. La segunda versión está en línea y la usa el negocio. Está en español e inglés, presenta las habitaciones, el restaurante y las actividades, y lleva a los huéspedes al motor de reservas o a WhatsApp.
+
+`HTML` `CSS` `JavaScript`
+
+[Ver el sitio](https://makaihostel.co)
+
+![Inicio del sitio web de Makai Hostel](capturas/4-makai.jpg)
 
 ## También
 
