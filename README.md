@@ -53,6 +53,10 @@ Chat de demostración, con un hotel ficticio, que consulta disponibilidad y prec
 
 El código de PulseMS y de los bots es privado. Con gusto hago una demostración de PulseMS en una entrevista.
 
+## También
+
+**Compresor de archivos en Java:** proyecto universitario de 2020, corregido en 2026. Usa el algoritmo de Huffman, con listas y árbol propios. [Probarlo en el navegador](https://dayeva.github.io/compresor-huffman/) · [Ver el código](https://github.com/dayeva/compresor-huffman)
+
 ## Cómo trabajo
 
 Uso agentes de IA como Claude Code en el desarrollo, con cambios pequeños, pull requests y pruebas automáticas.
